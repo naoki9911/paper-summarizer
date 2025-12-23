@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a90e2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0056b3;stop-opacity:1" />
+    </linearGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge> 
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon Part (Left side) -->
+  <g transform="translate(50, 25) scale(0.75)">
+    <!-- Background Rect for Icon -->
+    <rect x="0" y="0" width="200" height="200" rx="40" fill="url(#grad1)" filter="url(#dropShadow)" />
+    
+    <!-- Paper -->
+    <rect x="50" y="40" width="100" height="120" rx="5" fill="white" opacity="0.95" />
+    
+    <!-- Text Lines -->
+    <rect x="65" y="60" width="70" height="8" rx="2" fill="#a0c4ff" />
+    <rect x="65" y="80" width="70" height="8" rx="2" fill="#a0c4ff" />
+    <rect x="65" y="100" width="70" height="8" rx="2" fill="#a0c4ff" />
+    <rect x="65" y="120" width="40" height="8" rx="2" fill="#a0c4ff" />
+    
+    <!-- Magnifying Glass -->
+    <circle cx="130" cy="130" r="30" fill="none" stroke="#ffca28" stroke-width="6"/>
+    <line x1="152" y1="152" x2="170" y2="170" stroke="#ffca28" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- Text Part (Right side) -->
+  <text x="240" y="115" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="80" fill="#333">Paper</text>
+  <text x="240" y="115" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="80" fill="#4a90e2" dx="230">Summarizer</text>
+  
+  <!-- Subtitle (Optional) -->
+  <text x="245" y="155" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#666">AI-Powered Research Assistant</text>
+</svg>

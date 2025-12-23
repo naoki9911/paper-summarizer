@@ -1,0 +1,9 @@
+google-genai
+httpx
+python-dotenv
+rich
+rapidfuzz
+pandas
+bibtexparser>=v2.0.0b8
+openai
+docling
